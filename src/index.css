@@ -1,0 +1,30 @@
+.cancel-btn{
+    color: #034EA2;
+    border-color: #034EA2;
+    line-height: 0;
+    padding: 15px 24px;
+}
+
+.add-btn{
+    background-color: #034EA2;
+    color: #FFFFFF;
+    border-color: #034EA2;
+    line-height: 0;
+    padding: 15px 30px;
+}
+.header-bg{
+    background-color: #034EA2;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 24px;
+    text-align: left;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+}
+.m-left{
+    margin-left: 10px;
+}
+.m-right{
+    margin-right: 10px;
+}
